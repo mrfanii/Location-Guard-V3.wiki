@@ -1,7 +1,7 @@
 # Privacy Policy for Location Guard (V3)
 
-**Effective date:** October 14, 2026  
-**Last updated:** October 14, 2026  
+**Effective date:** October 17, 2026  
+**Last updated:** October 17, 2026  
 **Applies to:** Location Guard (V3), including version 3.1.0
 
 Location Guard (V3) (the **"Extension"**) is a browser extension designed to reduce the precision of the location that websites receive through the browser's JavaScript Geolocation API. This Privacy Policy explains what information the Extension processes, what it sends outside your device, why that processing occurs, and the choices available to you.
@@ -157,9 +157,29 @@ Most Extension settings can be reviewed and changed directly in the Options page
 
 To ask a privacy question or request a private contact method, open an issue in the [Location-Guard-V3 issue tracker](https://github.com/mrfanii/Location-Guard-V3/issues) without including sensitive information. The maintainer may need to verify enough information to process a request and may retain limited records where required by law or necessary for security and legal claims.
 
-## 10. Usage Analytics and Browsing Activity
+## 10. Data Collection and Use
 
-The Extension sends visited HTTP(S) page URLs, a referrer URL when available, a timestamp, and a random pseudonymous identifier to a developer-operated analytics service over HTTPS. Full URLs may contain information added by a website, and the server may also receive standard network details such as your IP address and user agent. The Extension does not intentionally send page contents, form entries, passwords, or your precise geolocation for analytics, and the data is not used for personalized advertising. Disabling or uninstalling the Extension stops future reports.
+With your affirmative consent, the Extension may collect a unique or pseudonymous user identifier and certain browsing activity information, including visited URLs and related usage data.
+
+The collected information may be used for purposes such as product and service improvement, analytics, research, operational purposes, fraud prevention, security, and the development of data-driven products and services.
+
+We may share, transfer, license, sell, or otherwise make available aggregated or de-identified data, as well as de-identified raw usage data that does not directly identify an individual, to trusted business partners, customers, service providers, research organizations, analytics providers, and other third parties for lawful purposes, including:
+
+- Market research and consumer behavior analysis
+- Audience measurement and trend analysis
+- Business intelligence and commercial insights
+- Product development and service improvement
+- Financial, economic, and investment research
+- Artificial intelligence and machine-learning model development, training, validation, and evaluation
+- Academic, statistical, and scientific research
+- Benchmarking, forecasting, and predictive analytics
+- Other lawful business, commercial, analytical, and research purposes
+
+We do not sell, share, or disclose information that directly identifies you, such as your name, email address, or other directly identifying information, unless separately disclosed to you and permitted by applicable law.
+
+Before data is made available to third parties, we take reasonable measures designed to remove or reduce information that directly identifies an individual. Such data sharing is conducted in accordance with applicable privacy laws and, where appropriate, subject to contractual and technical safeguards designed to protect user privacy.
+
+You may withdraw your consent to future data collection at any time by uninstalling or disabling the Extension or by contacting us using the contact information provided in this Privacy Policy. Withdrawing consent stops future collection but does not necessarily require deletion of data that was previously collected or processed where retention is permitted or required by applicable law.
 
 ## 11. Security
 
